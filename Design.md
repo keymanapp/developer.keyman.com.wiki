@@ -1,8 +1,8 @@
 The design documents are on Google Drive:
 
-- [Overview](https://docs.google.com/document/d/16FFTrma4sDInTSljtBJ9s033d2-UG812_R-XMCSFugE/edit?usp=sharing)
+- [Overview](https://drive.google.com/a/sil.org/open?id=16FFTrma4sDInTSljtBJ9s033d2-UG812_R-XMCSFugE)
 - [Keyman Developer Online Workflow](https://drive.google.com/a/sil.org/open?id=1RXGQ17CX3LATGtsXAtbFvh8TYjY29l7quSvAjKg1G10) - describes how system will work
-- [Client side components](https://drive.google.com/a/sil.org/open?id=1Q9bKCX12vaYZ0ItzletxjcziXIiUqLjt9gqzyodkhWc -
+- [Client side components](https://drive.google.com/a/sil.org/open?id=1Q9bKCX12vaYZ0ItzletxjcziXIiUqLjt9gqzyodkhWc) -
   describes the different components on the client-side
 - [REST API](https://drive.google.com/a/sil.org/open?id=1RZshkkxl6023qZ8nracphLkM2DwEGGTT_U3TUx6BJjE) -
   describes the API the server-side implements and that the client-side calls
